@@ -1,0 +1,20 @@
+# PCGsoft governed project manifest (proposal data only; not publication authority).
+schemaVersion: 1
+project:
+  id: moirae-protocol
+  name: Moirae Protocol
+  slug: moirae-protocol
+  public: true
+  category: open-source
+  status: prototype
+  statusLabel: "Early hackathon build — not production security software"
+  summary: "A Strands-powered operations agent that separates model proposals from deterministic action compilation, independent governance, human approval and evidence-aware effect reconciliation."
+  websiteState: none
+  parentProject: null
+  relatedProjects:
+    - fates
+    - ananke
+    - horae
+    - moirae-console
+    - moirae-code
+  lastReviewed: 2026-09-24
