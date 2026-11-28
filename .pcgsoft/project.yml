@@ -17,7 +17,7 @@ project:
   name: Moirae Protocol
   category: open-source
   statusLabel: Completed hackathon build — reference implementation of an agent with independent checks
-  summary: "An administrative assistant for sole traders, consultants, contractors and small professional teams who want help with routine work without letting an AI act freely. It reads the request, builds the exact action itself, checks it against the rules, and asks a person first whenever the outcome deserves one."
+  summary: "An administrative assistant for sole traders and small teams: AI help with routine work, but the assistant builds each action itself, checks it against the rules, and asks a person first when the outcome matters. A completed Apache-2.0 hackathon build."
   parentProject: null
   relatedProjects:
     - fates
